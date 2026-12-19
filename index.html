@@ -57,7 +57,7 @@ section{padding:70px 0}
 .st h2{font-size:clamp(26px,3.6vw,40px);font-weight:800;letter-spacing:-.02em}
 .sub{text-align:center;color:var(--muted);max-width:700px;margin:0 auto 36px;font-size:17px}
 /* cats */
-.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:34px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:34px}
 .cat{position:relative;border-radius:20px;padding:22px 16px 18px;text-align:center;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line2);color:#fff;font-weight:800;font-size:16px;transition:.2s}
 .cat:hover,.cat.on{border-color:#e879f9;box-shadow:0 0 30px -6px rgba(217,70,239,.8);transform:translateY(-3px)}
 .cat svg{width:46px;height:46px;margin:0 auto 12px;color:#e879f9;filter:drop-shadow(0 0 10px rgba(217,70,239,.7))}
@@ -117,7 +117,7 @@ footer .logo{justify-content:center;margin-bottom:10px}
 @media(max-width:1000px){.glow{display:none}.hgrid{grid-template-columns:1fr}.stage{height:340px;max-width:620px;margin:0 auto;width:100%}.grid{grid-template-columns:1fr 1fr}.ben{grid-template-columns:repeat(3,1fr)}.ben div:nth-child(4){border-left:0}.ben div:nth-child(n+4){border-top:1px solid var(--line)}.cats{grid-template-columns:repeat(3,1fr)}.jor{grid-template-columns:1fr 1fr}.mg{grid-template-columns:1fr}}
 @media(max-width:640px){.top .row{flex-wrap:wrap;gap:12px}.search{order:3;max-width:none;flex-basis:100%}.nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.nav a{white-space:nowrap;padding:8px 14px;font-size:14px}
  .hero{padding:32px 0 24px}.stage{height:250px}.grid,.jor,.trust{grid-template-columns:1fr}.ben{grid-template-columns:1fr 1fr}.ben div{border-left:0!important;border-top:1px solid var(--line)}.ben div:nth-child(-n+2){border-top:0}.ben div:last-child{grid-column:1/-1}
- .cats{grid-template-columns:1fr 1fr}.cat:last-child{grid-column:1/-1}.st:before,.st:after{max-width:40px}.foot{flex-wrap:wrap}.foot .btns{width:100%}.foot .btn{flex:1}.info{padding:22px 18px}.ov{padding:12px 8px}}
+ .cats{grid-template-columns:1fr 1fr}.st:before,.st:after{max-width:40px}.foot{flex-wrap:wrap}.foot .btns{width:100%}.foot .btn{flex:1}.info{padding:22px 18px}.ov{padding:12px 8px}}
 </style>
 </head>
 <body>
@@ -235,12 +235,12 @@ const PRODUTOS = [
   itens:['Dashboard com faturamento, lucro e despesas','Calculadora 3D de preço com todos os custos','Vendas, despesas e estoque de filamento','Metas, relatórios e assistente Max 24h'],
   imgs:['img/gestao.jpg','img/gestao-2.jpg','img/gestao-3.jpg']},
  {id:'printmaster', nome:'PrintMaster 3D', cat:'producao', tag:'Imprima sem erro', preco:'37',
-  checkout:'', pagina:'',
+  checkout:'https://appdigitalhub.com.br/c/E9E93898', pagina:'',
   resumo:'Abra seu STL, 3MF ou OBJ e veja tempo, filamento e custo antes de imprimir. Perfis prontos e solução para as falhas mais comuns.',
   itens:['Visualização 3D e camada por camada','Plano de impressão completo (exporta .ini)','10 perfis prontos e 13 impressoras','24 falhas com solução passo a passo'],
   imgs:['img/printmaster.jpg','img/printmaster-3.jpg','img/printmaster-2.jpg']},
- {id:'vitrine', nome:'Vitrine 3D PRO', cat:'vendas', tag:'Anúncios com IA', preco:'67',
-  checkout:'', pagina:'',
+ {id:'vitrine', nome:'Vitrine 3D PRO', cat:'vendas', tag:'Anúncios com IA', preco:'47',
+  checkout:'https://appdigitalhub.com.br/c/9D0563AC', pagina:'',
   resumo:'Da foto simples ao anúncio que vende. Gere títulos, descrições, hashtags e imagens comerciais para Shopee, Mercado Livre e Instagram.',
   itens:['Anúncio pronto com IA para cada plataforma','Kit de imagens comerciais em 1 clique','Remoção de fundo, mockups e ajuste de cores','Templates prontos e controle de resultados'],
   imgs:['img/vitrine.jpg']},
@@ -250,7 +250,7 @@ const PRODUTOS = [
   itens:['Estoque em kg, dinheiro parado e consumo do mês','Prateleira visual com o nível de cada carretel','Lista de compras automática pelo WhatsApp','Etiquetas em PDF e calculadora de preço'],
   imgs:['img/filament.webp']},
  {id:'modela', nome:'ModelaAI 3D', cat:'modelagem', tag:'Personalizador', preco:'37',
-  checkout:'', pagina:'',
+  checkout:'https://appdigitalhub.com.br/c/F3B821B0', pagina:'',
   resumo:'Personalize peças católicas com nome, frase e data e baixe o arquivo pronto para o seu fatiador.',
   itens:['Crucifixos, santos, medalhas, oratórios e presépios','Nomes, frases e datas em relevo ou gravados','Base personalizada para a sua imagem (STL)','Exportação STL / 3MF com verificação da malha'],
   imgs:['img/modela.jpg','img/modela-2.jpg']},
@@ -259,8 +259,13 @@ const PRODUTOS = [
   resumo:'Etiquetas, cartões de agradecimento e materiais com a sua marca para cada encomenda parecer de loja grande.',
   itens:['7 peças: cartão, cupom, etiquetas, lacre e mais','Seu logo, Instagram e WhatsApp em tudo de uma vez','QR Code automático e 3 estilos','PDF para imprimir em casa ou na gráfica'],
   imgs:['img/embalagens.webp']},
+ {id:'metodo', nome:'Método Mercado Livre e Shopee 3D', cat:'cursos', tag:'Curso completo', preco:'197',
+  checkout:'https://appdigitalhub.com.br/c/124EEBFF', pagina:'',
+  resumo:'O passo a passo completo para montar sua loja e vender suas peças impressas em 3D no Mercado Livre e na Shopee.',
+  itens:['9 módulos e 24 aulas, do zero às vendas','Calculadora de preço com as taxas do ML e da Shopee','Gerador de títulos e descrições para anúncios','60 ideias de produtos 3D que vendem','Respostas prontas para clientes e checklist de lançamento','Acesso vitalício, no celular e no computador'],
+  imgs:['img/metodo.webp']},
 ];
-const CATS=[['todos','Todas','all','Ver tudo'],['financas','Finanças','coin','Lucro e preço'],['producao','Produção','printer','Impressão e estoque'],['vendas','Vendas','megaphone','Anúncios e marca'],['modelagem','Modelagem','cube','Peças personalizadas']];
+const CATS=[['todos','Todas','all','Ver tudo'],['financas','Finanças','coin','Lucro e preço'],['producao','Produção','printer','Impressão e estoque'],['vendas','Vendas','megaphone','Anúncios e marca'],['modelagem','Modelagem','cube','Peças personalizadas'],['cursos','Cursos','book','Aprenda a vender']];
 /* ========================================================== */
 const $=s=>document.querySelector(s);let cat='todos';
 const ok='<svg><use href="#ok"/></svg>';
